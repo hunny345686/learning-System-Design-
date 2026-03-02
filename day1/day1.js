@@ -1,6 +1,4 @@
 // Scalability
-
-
 // Verical Scalling
 import express from "express";
 
@@ -16,8 +14,6 @@ app.get("/", (req, res) => {
 
 
 // scale horizontally
-
-
 
 if (cluster.isPrimary) {
     const numCPUs = os.cpus().length;
